@@ -1,21 +1,19 @@
-# Home
-
-## Description
+# Description
 Unofficial EpicGames Launcher in javascript.
 
-## Game clients
+# Game clients
 
 - [`node-epicgames-fortnite-client`](https://github.com/SzymonLisowiec/node-epicgames-fortnite-client)
 
-## Installation
+# Installation
 ```
 npm i epicgames-client --save
 ```
 
-## Do you need help?
+# Do you need help?
 Check our discord server: https://discord.gg/HxGfuEx
 
-## Example
+# Example
 ```javascript
 const EGClient = require('epicgames-client').Client;
 
