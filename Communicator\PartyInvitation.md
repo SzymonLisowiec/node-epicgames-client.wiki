@@ -1,7 +1,7 @@
 ## Properties
 
 - __sender__ [`User`]
-- __party__ [`Communicator/Party`]
+- __party__ [`Communicator\Party`]
 - __time__ [`Date`]
 
 ## Methods
