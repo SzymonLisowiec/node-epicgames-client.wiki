@@ -21,7 +21,15 @@ let client = new Client({
 		console.log(author.display_name + ': ' + data.message);
 	});
 
-	communicator.on('party:invitation', invitation => {
+	/**
+	  * Fortnite:
+	  */
+	
+	let Fortnite = require('epicgames-fortnite-client');
+
+	let fn = await eg.runGame(Fortnite);
+	
+	fn.communicator.on('party:invitation', invitation => {
 		invitation.accept();
 	});
 
