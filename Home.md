@@ -15,20 +15,20 @@ Check our discord server: https://discord.gg/HxGfuEx
 
 # Example
 ```javascript
-const EGClient = require('epicgames-client').Client;
+const { Client } = require('epicgames-client');
 
-let eg = new EGClient({
+let client = new Client({
     email: 'EMAIL',
     password: 'PASSWORD'
 });
 
-eg.init().then(async (success) => {
+client.init().then(async (success) => {
 	
 	if(success){
 		
-		if(await eg.login()){
+		if(await client.login()){
 			
-			let account = await eg.lookup('Kysune');
+			let account = await client.lookup('Kysune');
 			
 			if(account){
 			
