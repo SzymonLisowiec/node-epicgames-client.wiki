@@ -21,6 +21,10 @@ let client = new Client({
 		console.log(author.display_name + ': ' + data.message);
 	});
 
+	communicator.on('party:invitation', invitation => {
+		invitation.askToJoin(invitation.sender.jid);
+	});
+
 })();
 ```
 
