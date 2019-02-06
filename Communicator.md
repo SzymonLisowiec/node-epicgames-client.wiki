@@ -22,7 +22,7 @@ let client = new Client({
 	});
 
 	/**
-	  * Fortnite:
+	  * Accepting invitation to Fortnite:
 	  */
 	
 	let Fortnite = require('epicgames-fortnite-client');
