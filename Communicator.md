@@ -22,7 +22,7 @@ let client = new Client({
 	});
 
 	communicator.on('party:invitation', invitation => {
-		invitation.askToJoin(invitation.sender.jid);
+		invitation.accept(invitation.sender.jid);
 	});
 
 })();
