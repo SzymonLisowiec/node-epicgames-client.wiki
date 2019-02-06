@@ -15,8 +15,8 @@
 - __members__ [`Integer`]
 - __max_members__ [`Integer`]
 - __not_accepting_reason__ [`String`]
-- __party_data__ [`Communicator\PartyData`]
-- __member_data__ [`Communicator\PartyMemberData`]
+- __party_data__ [[`Communicator\PartyData`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator%5CPartyData)]
+- __member_data__ [[`Communicator\PartyMemberData`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator%5CPartyMemberData)]
 
 ### Aliases fro `party_data`
 - __party_state__ [`String`]
@@ -35,6 +35,7 @@
 
 ### invite(jid)
 > Send invite to player.
+Returns
 
 ### findMemberById(account_id)
 > Finding member by account's id.
