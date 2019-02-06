@@ -18,7 +18,7 @@
 - __party_data__ [[`Communicator\PartyData`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator%5CPartyData)]
 - __member_data__ [[`Communicator\PartyMemberData`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator%5CPartyMemberData)]
 
-### Aliases fro `party_data`
+### Aliases for `party_data`
 - __party_state__ [`String`]
 - __privacy_settings__ [`Object`] - informations about party privacy settings
 - __allow_join_in_progress__ [`Boolean`]
