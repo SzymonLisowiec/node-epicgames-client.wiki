@@ -42,3 +42,6 @@ Returns
 
 ### askToJoin(jid)
 > Trying join to player.
+
+### exit()
+> Exiting from party
