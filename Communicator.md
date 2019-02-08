@@ -14,9 +14,7 @@ let client = new Client({
 	if(!await client.init() || !await client.login())
 		throw 'Error while initialize or login process.';
 
-	let communicator = client.communicator;
-
-	communicator.on('friend:message', async data => {
+	client.communicator.on('friend:message', async data => {
 		let author = await client.getProfile(data.account_id);
 		console.log(author.display_name + ': ' + data.message);
 	});
@@ -35,6 +33,9 @@ let client = new Client({
 
 })();
 ```
+
+## Notice about whispering to PS/XBOX players
+From launcher client (`client.communicator` in above example) you can whispering only to PC, NS and mobile players. You have to use fortnite client (`fn.communicator` in above exmaple) to whispering to PC, NS, PS, XBOX and mobile players.
 
 ## Methods
 
