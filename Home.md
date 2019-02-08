@@ -22,24 +22,20 @@ let client = new Client({
     password: 'PASSWORD'
 });
 
-client.init().then(async (success) => {
+(async _ => {
+
+	if(!await client.init() || !await client.login())
+		throw 'Error while initialize or login process.';
 	
-	if(success){
-		
-		if(await client.login()){
+	let account = await client.lookup('Kysune');
 			
-			let account = await client.lookup('Kysune');
-			
-			if(account){
-			
-				console.log(account.account_name + '\'s id: ' + account.id);
-				//It will return "Kysune's id: 9a1d43b1d826420e9fa393a79b74b2ff"
-				
-			}
-		
-		}
-	
+	if(!account){
+		console.log('Cannot found player.');
+		return;
 	}
-	
-});
+			
+	console.log(account.account_name + '\'s id: ' + account.id);
+	//It will return "Kysune's id: 9a1d43b1d826420e9fa393a79b74b2ff"
+
+})();
 ```
