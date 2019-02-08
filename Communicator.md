@@ -36,6 +36,7 @@ let client = new Client({
 
 ## Notice about whispering to PS/XBOX players
 From launcher client (`client.communicator` in above example) you can whispering only to PC, NS and mobile players. You have to use fortnite client (`fn.communicator` in above exmaple) to whispering to PC, NS, PS, XBOX and mobile players.
+Thanks [@iXyles](https://github.com/iXyles) for the insight.
 
 ## Methods
 
