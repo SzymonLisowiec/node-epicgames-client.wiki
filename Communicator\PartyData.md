@@ -2,14 +2,14 @@
 
 ## Properties
 
-- __party_state__ [`String`]
-- __privacy_settings__ [`Object`] - informations about party privacy settings
-- __allow_join_in_progress__ [`Boolean`]
-- __is_squad_fill__ [`Boolean`] - is squad fill enabled
-- __party_is_joined_in_progress__ [`Boolean`]
-- __game_session_id__ [`String`]
-- __game_session_key__ [`String`]
-- __connection_started__ [`Boolean`]
-- __matchmaking_result__ [`String`]
-- __matchmaking_state__ [`String`]
+- __partyState__ [`String`]
+- __privacySettings__ [`Object`] - informations about party privacy settings
+- __allowJoinInProgress__ [`Boolean`]
+- __isSquadFill__ [`Boolean`] - is squad fill enabled
+- __partyIsJoinedInProgress__ [`Boolean`]
+- __gameSessionId__ [`String`]
+- __gameSessionKey__ [`String`]
+- __connectionStarted__ [`Boolean`]
+- __matchmakingResult__ [`String`]
+- __matchmakingState__ [`String`]
 - __playlist__ [`Object`] - informations about selected game mode
