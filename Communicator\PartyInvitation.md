@@ -1,7 +1,11 @@
 ## Properties
 
 - __sender__ [`User`]
-- __party__ [`Communicator\Party`]
+- __partyId__ [`String`]
+- __partyTypeId__ [`Integer`]
+- __accessKey__ [`String`]
+- __appId__ [`Integer`]
+- __buildId__ [`String`]
 - __time__ [`Date`]
 
 ## Methods
