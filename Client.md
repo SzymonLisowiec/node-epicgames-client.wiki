@@ -3,18 +3,16 @@
 const { Client } = require('epicgames-client');
 
 let client = new Client({
+  
+  email: '',
+  password: '',
 
-	email: '',
-	password: '',
+  debug: null, // if you need console/file output with logs. Simple you can use `console.log`
+  useWaitingRoom: true, // false to ignore waiting room (epicgames load balancer)
 
-	debug: null, // if you need console/file output with logs. Simple you can use `console.log`
-	use_waiting_room: true, // false to ignore waiting room (epicgames load balancer)
-
-	http: {
-		// settings for lib https://github.com/request/request
-	},
-	
-	backward_compatibility: false // Set on true if you want old-style response in methods getFriends() and lookup()
+  http: {
+    // settings for lib https://github.com/request/request
+  }
 
 });
 ```
@@ -22,20 +20,19 @@ let client = new Client({
 ## Properties
 
 - __build__ - Desktop's launcher version
-- __ue_build__ - Unreal Engine version
-- __app_name__ - Application name, everytime `Launcher`.
-- __app_xmpp_name__ - Application name for xmpp service.
+- __UEBuild__ - Unreal Engine version
+- __appName__ - Application name, everytime `Launcher`.
 - __account__ - logged account's object
   - __id__
-  - __display_name__
-  - __first_name__
-  - __last_name__
+  - __displayName__
+  - __firstName__
+  - __lastName__
   - __email__
-  - __age_group__
+  - __ageGroup__
   - __country__
-  - __preferred_language__
-  - __last_login__
-  - __failed_login_attempts__
+  - __preferredLanguage__
+  - __lastLogin__
+  - __failedLoginAttempts__
 
 ## Methods
 
