@@ -37,7 +37,7 @@
 > Send invite to player.
 Returns
 
-### findMemberById(account_id)
+### findMemberById(accountId)
 > Finding member by account's id.
 
 ### askToJoin(jid)
