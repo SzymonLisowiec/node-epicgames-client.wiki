@@ -61,54 +61,54 @@ let client = new Client({
 * __game__ {_object_} - game library, e.g. [epicgames-fortnite-client](https://github.com/SzymonLisowiec/node-epicgames-fortnite-client)
 * __options__ {_object_} (optional) - game library constructor options
 
-### setLanguage(iso_lang_code)
-* __iso_lang_code__ {_string_} - e.g. `en`, `en-US`, `pl`, `pl-PL`
+### setLanguage(language)
+* __language__ {_string_} - e.g. `en`, `en-US`, `pl`, `pl-PL`
 
-### getProfile(id_or_name)
+### getProfile(user)
 > Returns `User` object or `false` if user not found.
-* __id_or_name__ {_string_} - user's display name or id
+* __user__ {_string_} - user's display name or id
 
 ### getProfiles(arr)
 > Returns array of `User` objects.
 * __arr__ {_array_} - Array with names or ids (can be mixed)
 
-### lookup(display_name)
+### lookup(displayName)
 > Returns account's id, display name and extarnalAuths or `false` if user not found. I recommend use `getProfile` method.
-* __display_name__ {_string_} - user's display name
+* __displayName__ {_string_} - user's display name
 
-### getFriends([include_pending=false])
+### getFriends([includePending=false])
 > Returns array of your friends (`Friend` objects).
-* __include_pending__ {_boolean_} (optional) - whether including pending friends (invite requests).
+* __includePending__ {_boolean_} (optional) - whether including pending friends (invite requests).
 
 ### getPendingFriends()
 > Returns array of your pending friends.
 
-### hasFriend(id_or_name)
+### hasFriend(user)
 > Verifying given account is your friend.
-* __id_or_name__ {_string_} - user's display name or id
+* __user__ {_string_} - user's display name or id
 
 ### getFriendsBlocklist()
 > Returns array of your blacklisted friends.
 
-### blockFriend(id_or_name)
+### blockFriend(user)
 > Blocking a friend. Returns `Friend` or `false` depending on whether the operation was successful.
-* __id_or_name__ {_string_} - user's display name or id
+* __user__ {_string_} - user's display name or id
 
-### removeFriend(id_or_name)
+### removeFriend(user)
 > Removing a friend. Returns `Friend` or `false` depending on whether the operation was successful.
-* __id_or_name__ {_string_} - user's display name or id
+* __user__ {_string_} - user's display name or id
 
-### inviteFriend(id_or_name)
+### inviteFriend(user)
 > Sending a friend invite request. Returns `Friend` or `false` depending on whether the operation was successful.
-* __id_or_name__ {_string_} - user's display name or id
+* __user__ {_string_} - user's display name or id
 
-### acceptFriendRequest(id_or_name)
+### acceptFriendRequest(user)
 > Accepting friend's invitation. Alias for method inviteFriend
-* __id_or_name__ {_string_} - user's display name or id
+* __user__ {_string_} - user's display name or id
 
-### declineFriendRequest(id_or_name)
+### declineFriendRequest(user)
 > Declining friend's invitation. Alias for method removeFriend
-* __id_or_name__ {_string_} - user's display name or id
+* __user__ {_string_} - user's display name or id
 
 ### getLauncherInfo()
 > Returns object with informations about the current client (build etc.).
