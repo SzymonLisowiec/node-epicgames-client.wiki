@@ -3,32 +3,32 @@
 ## Properties
 
 - __id__ [`Integer`]
-- __type_id__ [`Integer`]
-- __access_key__ [`String`] - key needed to join into party
+- __typeId__ [`Integer`]
+- __accessKey__ [`String`] - key needed to join into party
 - __password__ [`String`]
-- __app_id__ [`String`]
-- __build_id__ [`String`]
+- __appId__ [`String`]
+- __buildId__ [`String`]
 - __leader__ [`String`] - leader account's id
-- __presence_permissions__ [`Integer`]
-- __invite_permissions__ [`Integer`]
+- __presencePermissions__ [`Integer`]
+- __invitePermissions__ [`Integer`]
 - __flags__ [`Integer`]
 - __members__ [`Integer`]
-- __max_members__ [`Integer`]
-- __not_accepting_reason__ [`String`]
-- __party_data__ [[`Communicator\PartyData`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator%5CPartyData)]
-- __member_data__ [[`Communicator\PartyMemberData`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator%5CPartyMemberData)]
+- __maxMembers__ [`Integer`]
+- __notAcceptingReason__ [`String`]
+- __data__ [[`Communicator\PartyData`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator%5CPartyData)]
+- __me__ [[`Communicator\PartyMember`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator%5CPartyMember)]
 
-### Aliases for `party_data`
-- __party_state__ [`String`]
-- __privacy_settings__ [`Object`] - informations about party privacy settings
-- __allow_join_in_progress__ [`Boolean`]
-- __is_squad_fill__ [`Boolean`] - is squad fill enabled
-- __party_is_joined_in_progress__ [`Boolean`]
-- __game_session_id__ [`String`]
-- __game_session_key__ [`String`]
-- __connection_started__ [`Boolean`]
-- __matchmaking_result__ [`String`]
-- __matchmaking_state__ [`String`]
+### Aliases for `data`
+- __partyState__ [`String`]
+- __privacySettings__ [`Object`] - informations about party privacy settings
+- __allowJoinInProgress__ [`Boolean`]
+- __isSquadFill__ [`Boolean`] - is squad fill enabled
+- __partyIsJoinedInProgress__ [`Boolean`]
+- __gameSessionId__ [`String`]
+- __gameSessionKey__ [`String`]
+- __connectionStarted__ [`Boolean`]
+- __matchmakingResult__ [`String`]
+- __matchmakingState__ [`String`]
 - __playlist__ [`Object`] - informations about selected game mode
 
 ## Methods
