@@ -8,6 +8,11 @@
 ### setReady(isReady)
 > Alias for [`Communicator\PartyMemberData#setReady`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator%5CPartyMemberData#setreadyisready-jid)
 
+### setEmote(asset)
+> Alias for [`Communicator\PartyMemberData#setEmote`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator%5CPartyMemberData#setemoteasset-jid)
 
-### reject()
-> Rejecting invitation
+### clearEmote()
+> Alias for [`Communicator\PartyMemberData#clearEmote`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator%5CPartyMemberData#clearemotejid)
+
+### setBRCharacter(asset)
+> Alias for [`Communicator\PartyMemberData#setBRCharacter`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator%5CPartyMemberData#setbrcharacterasset-jid)
