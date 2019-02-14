@@ -21,7 +21,7 @@
 > Alias for [`Communicator\PartyMemberData#setBRCharacter`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator%5CPartyMemberData#setbrcharacterasset-jid)
 
 ### setBRBanner(id, color, seasonLevel)
-> Alias for [`Communicator\PartyMemberData#setBRCharacter`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator%5CPartyMemberData#setbrbannerid-color-seasonlevel-jid)
+> Alias for [`Communicator\PartyMemberData#setBRBanner`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator%5CPartyMemberData#setbrbannerid-color-seasonlevel-jid)
 
 ### setBattlePass(show, passLevel, selfBoostXp, friendBoostXp)
 > Alias for [`Communicator\PartyMemberData#setBattlePass`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator%5CPartyMemberData#setbattlepassshow-passlevel-selfboostxp-friendboostxp-jid)
