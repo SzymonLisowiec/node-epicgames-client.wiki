@@ -6,23 +6,23 @@
 
 ## Methods
 
-### setReady(is_ready, jid)
+### setReady(isReady, jid)
 > Set ready.
-- __is_ready__ [`Boolean`]
+- __isReady__ [`Boolean`]
 - __jid__ [`String|Array|JID`]
 
-### setEmote(emote_asset, jid)
+### setEmote(asset, jid)
 > Playing emote in lobby. Emote will be infinity playing. Read below notice.
-- __emote_asset__ [`String`] - e.g. `/Game/Athena/Items/Cosmetics/Dances/EID_KPopDance01.EID_KPopDance01`
+- __asset__ [`String`] - e.g. `/Game/Athena/Items/Cosmetics/Dances/EID_KPopDance01.EID_KPopDance01`
 - __jid__ [`String|Array|JID`]
 
 ### clearEmote(jid)
 > Stop playing emote.
 - __jid__ [`String|Array|JID`]
 
-### setBRCharacter(character_asset, jid)
+### setBRCharacter(asset, jid)
 > Change character outfit. Read below notice.
-- __character_asset__ [`String`] - e.g. `/Game/Athena/Items/Cosmetics/Characters/CID_342_Athena_Commando_M_StreetRacerMetallic.CID_342_Athena_Commando_M_StreetRacerMetallic`
+- __asset__ [`String`] - e.g. `/Game/Athena/Items/Cosmetics/Characters/CID_342_Athena_Commando_M_StreetRacerMetallic.CID_342_Athena_Commando_M_StreetRacerMetallic`
 - __jid__ [`String|Array|JID`]
 
 ## Notice
