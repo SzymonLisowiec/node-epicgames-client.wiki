@@ -29,7 +29,7 @@
 
 ### setInputType(inputType, jid)
 > Sets input type. __This method have to be used before join into party.__
-- __inputType__ [[`EInputType`](https://github.com/SzymonLisowiec/node-epicgames-client/blob/master/enums/InputType.js)]
+- __inputType__ [[`EInputType`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Enums#einputtype)]
 - __jid__ [`String|Array|JID`]
 
 ### setBRBanner(id, color, seasonLevel, jid)
