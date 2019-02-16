@@ -1,4 +1,11 @@
-# __Support for parties is still experimental, properties and methods may change__
+# Example of making party
+```javascript
+const party = fortnite.communicator.makeParty({
+  typeId: 286331153, // type of party, 286331153 is for Battle Royale
+  appId: fortnite.appName,
+  buildId: fortnite.buildId,
+});
+```
 
 ## Properties
 
