@@ -1,4 +1,4 @@
-# Example of making party
+## Example of making party
 ```javascript
 const party = fortnite.communicator.makeParty({
   typeId: 286331153, // type of party, 286331153 is for Battle Royale
