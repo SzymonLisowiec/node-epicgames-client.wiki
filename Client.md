@@ -41,7 +41,7 @@ let client = new Client({
 
 ### login(twoFactorCode)
 > Login to an account.
-- __twoFactorCode__ [`String|Integer|Function`]
+- __twoFactorCode__ [`String|Integer|Function`] (optional)
 
 ### logout()
 > Kill account's session on epicgames servers.
