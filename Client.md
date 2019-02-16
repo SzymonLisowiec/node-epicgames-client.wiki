@@ -39,76 +39,77 @@ let client = new Client({
 ### init()
 > Initialize client
 
-### login()
+### login(twoFactorCode)
 > Login to an account.
+- __twoFactorCode__ [`String|Integer|Function`]
 
 ### logout()
 > Kill account's session on epicgames servers.
 
 ### isID(value)
 > Checks if `value` is account's id.
-* __value__ {_string_}
+* __value__ [`String`]
 
 ### isDisplayName(value)
 > Checks if `value` is account's display name.
-* __value__ {_string_}
+* __value__ [`String`]
 
 ### getEpicDomains()
 > Returns array of domains using by EpicGames.
 
 ### runGame(game, options)
 > Returns game object or `false` if can't run game.
-* __game__ {_object_} - game library, e.g. [epicgames-fortnite-client](https://github.com/SzymonLisowiec/node-epicgames-fortnite-client)
-* __options__ {_object_} (optional) - game library constructor options
+* __game__ [`Object`] - game library, e.g. [epicgames-fortnite-client](https://github.com/SzymonLisowiec/node-epicgames-fortnite-client)
+* __options__ [`Object`] (optional) - game library constructor options
 
 ### setLanguage(language)
-* __language__ {_string_} - e.g. `en`, `en-US`, `pl`, `pl-PL`
+* __language__ [`String`] - e.g. `en`, `en-US`, `pl`, `pl-PL`
 
 ### getProfile(user)
 > Returns `User` object or `false` if user not found.
-* __user__ {_string_} - user's display name or id
+* __user__ [`String`] - user's display name or id
 
 ### getProfiles(arr)
 > Returns array of `User` objects.
-* __arr__ {_array_} - Array with names or ids (can be mixed)
+* __arr__ [`Array`] - Array with names or ids (can be mixed)
 
 ### lookup(displayName)
 > Returns account's id, display name and extarnalAuths or `false` if user not found. I recommend use `getProfile` method.
-* __displayName__ {_string_} - user's display name
+* __displayName__ [`String`] - user's display name
 
 ### getFriends([includePending=false])
 > Returns array of your friends (`Friend` objects).
-* __includePending__ {_boolean_} (optional) - whether including pending friends (invite requests).
+* __includePending__ [`Boolean`] (optional) - whether including pending friends (invite requests).
 
 ### getPendingFriends()
 > Returns array of your pending friends.
 
 ### hasFriend(user)
 > Verifying given account is your friend.
-* __user__ {_string_} - user's display name or id
+* __user__ [`String`] - user's display name or id
 
 ### getFriendsBlocklist()
 > Returns array of your blacklisted friends.
 
 ### blockFriend(user)
 > Blocking a friend. Returns `Friend` or `false` depending on whether the operation was successful.
-* __user__ {_string_} - user's display name or id
+* __user__ [`String`] - user's display name or id
 
 ### removeFriend(user)
 > Removing a friend. Returns `Friend` or `false` depending on whether the operation was successful.
-* __user__ {_string_} - user's display name or id
+* __user__ [`String`] - user's display name or id
 
 ### inviteFriend(user)
 > Sending a friend invite request. Returns `Friend` or `false` depending on whether the operation was successful.
-* __user__ {_string_} - user's display name or id
+* __user__ [`String`] - user's display name or id
 
 ### acceptFriendRequest(user)
 > Accepting friend's invitation. Alias for method inviteFriend
-* __user__ {_string_} - user's display name or id
+* __user__ [`String`] - user's display name or id
 
 ### declineFriendRequest(user)
 > Declining friend's invitation. Alias for method removeFriend
-* __user__ {_string_} - user's display name or id
+* __user__ [`String`] - user's display name or id
 
 ### getLauncherInfo()
 > Returns object with informations about the current client (build etc.).
