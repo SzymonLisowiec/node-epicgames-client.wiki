@@ -5,6 +5,9 @@
 
 ## Methods
 
+### promote()
+> Gives leader for this member.
+
 ### setReady(isReady)
 > Alias for [`Communicator\PartyMemberData#setReady`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator%5CPartyMemberData#setreadyisready-jid)
 
