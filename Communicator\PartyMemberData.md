@@ -20,7 +20,7 @@
 - __jid__ [`String|Array|JID`]
 
 ### setBattlePass(show, passLevel, selfBoostXp, friendBoostXp, jid)
-> Sets BattlePass informations. __This method have to be used before join into party.__
+> Sets BattlePass informations.
 - __show__ [`Boolean`]
 - __passLevel__ [`Integer`]
 - __selfBoostXp__ [`Integer`]
@@ -28,12 +28,12 @@
 - __jid__ [`String|Array|JID`]
 
 ### setInputType(inputType, jid)
-> Sets input type. __This method have to be used before join into party.__
+> Sets input type.
 - __inputType__ [[`EInputType`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Enums#einputtype)]
 - __jid__ [`String|Array|JID`]
 
 ### setBRBanner(id, color, seasonLevel, jid)
-> Sets banner. __This method have to be used before join into party.__
+> Sets banner.
 - __id__ [`String`] - e.g. `standardbanner15`
 - __color__ [`String`] e.g. `defaultcolor15`
 - __seasonLevel__ [`Integer`]
