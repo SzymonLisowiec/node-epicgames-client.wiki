@@ -52,3 +52,12 @@ Returns
 
 ### exit()
 > Exiting from party
+
+### setPrivacy(privacy, allowFriends)
+- __privacy__ [[`EPartyPrivacy`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Enums#epartyprivacy)]
+- __allowFriends__ [`Boolean`]
+
+### setPlaylist(playlistName, tournamentId, eventWindowId)
+- __playlistName__ [`String`]
+- __tournamentId__ [`String`]
+- __eventWindowId__ [`String`]
