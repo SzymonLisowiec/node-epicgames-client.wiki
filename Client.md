@@ -43,8 +43,36 @@ let client = new Client({
 > Login to an account.
 - __twoFactorCode__ [`String|Integer|Function`] (optional)
 
+### register(options)
+> Register an account.
+- __options__ [`Object`]
+  - __country__ [`String`] - e.g. `US`, `PL`
+  - __firstName__ [`String`]
+  - __lastName__ [`String`]
+  - __displayName__ [`String`]
+  - __email__ [`String`]
+  - __password__ [`String`]
+
+### resendEmailVerification()
+> Resend e-mail verification.
+
 ### logout()
 > Kill account's session on epicgames servers.
+
+### enableTwoFactor(type, twoFactorCode)
+> Enable two factor authentication. Returns object with `secret` and `otpauth` if successed or `false` on failature.
+- __type__ [`String`] - `authenticator` or `email`
+- __twoFactorCode__ [`String|Integer|Function`] Function have two parameters `secret` and `otpauth`
+```
+await client.enableTwoFactor('authenticator', (secret, otpauth) => {
+  fs.writeFileSync('./secret.txt', secret);
+  return authenticator.generateToken(secret);
+})
+```
+
+### disableTwoFactor(type)
+> Disable two factor authentication. Returns `true` or `false`.
+- __type__ [`String`] - `authenticator` or `email`
 
 ### isID(value)
 > Checks if `value` is account's id.
