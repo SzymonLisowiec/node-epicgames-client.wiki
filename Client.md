@@ -63,7 +63,7 @@ let client = new Client({
 > Enable two factor authentication. Returns object with `secret` and `otpauth` if successed or `false` on failature.
 - __type__ [`String`] - `authenticator` or `email`
 - __twoFactorCode__ [`String|Integer|Function`] Function have two parameters `secret` and `otpauth`
-```
+```javascript
 await client.enableTwoFactor('authenticator', (secret, otpauth) => {
   fs.writeFileSync('./secret.txt', secret);
   return authenticator.generateToken(secret);
