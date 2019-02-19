@@ -1,6 +1,6 @@
 ## Example of making party
 ```javascript
-const party = fortnite.communicator.makeParty({
+const party = await fortnite.communicator.makeParty({
   typeId: 286331153, // type of party, 286331153 is for Battle Royale
   appId: fortnite.appName,
   buildId: fortnite.buildId,
