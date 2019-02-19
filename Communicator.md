@@ -41,11 +41,15 @@ Thanks [@iXyles](https://github.com/iXyles) for the insight.
 ## Methods
 
 ### sendMessage(id, message)
-* __id__ {_string_} - user's id
-* __message__ {_string_} - message
+* __id__ [`String`] - user's id
+* __message__ [`String`] - message
 
 ### updateStatus([status=null])
-* __status__ {_string, object or null_} (optional) - status is displaying under name on friends list.
+* __status__ [`String|Object|null`] (optional) - status is displaying under name on friends list.
+
+### sendProbe(jid)
+> Sending request for presence.
+- __jid__ [`JID|String`]
 
 ## Events
 
