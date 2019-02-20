@@ -39,9 +39,12 @@ let client = new Client({
 ### init()
 > Initialize client
 
-### login(twoFactorCode)
+### login(options)
 > Login to an account.
-- __twoFactorCode__ [`String|Integer|Function`] (optional)
+- __options__ [`Object`] (optional)
+- __options.email__ [`String`] (optional)
+- __options.password__ [`String`] (optional)
+- __options.twoFactorCode__ [`String|Number|Function`] (optional)
 
 ### register(options)
 > Register an account.
