@@ -42,9 +42,9 @@ let client = new Client({
 ### login(options)
 > Login to an account.
 - __options__ [`Object`] (optional)
-- __options.email__ [`String`] (optional)
-- __options.password__ [`String`] (optional)
-- __options.twoFactorCode__ [`String|Number|Function`] (optional)
+  - __email__ [`String`] (optional)
+  - __password__ [`String`] (optional)
+  - __twoFactorCode__ [`String|Number|Function`] (optional)
 
 ### register(options)
 > Register an account.
