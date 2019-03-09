@@ -16,7 +16,7 @@ let client = new Client({
 
 	client.communicator.on('friend:message', async data => {
 		let author = await client.getProfile(data.account_id);
-		console.log(author.display_name + ': ' + data.message);
+		console.log(author.displayName + ': ' + data.message);
 	});
 
 	/**
