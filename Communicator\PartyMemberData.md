@@ -14,6 +14,11 @@
 > Stop playing emote.
 - __jid__ [`String|Array|JID`]
 
+### setBackpack(asset, jid)
+> Change character's backpack.
+- __asset__ [`String`]
+- __jid__ [`String|Array|JID`]
+
 ### setBRCharacter(asset, jid)
 > Change character outfit. Read below notice.
 - __asset__ [`String`] - e.g. `/Game/Athena/Items/Cosmetics/Characters/CID_342_Athena_Commando_M_StreetRacerMetallic.CID_342_Athena_Commando_M_StreetRacerMetallic`
