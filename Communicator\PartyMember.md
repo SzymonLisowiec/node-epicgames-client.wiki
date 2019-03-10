@@ -22,7 +22,6 @@
 
 ### setBackpack(asset)
 > Alias for [`Communicator\PartyMemberData#setBackpack`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator%5CPartyMemberData#setbackpackasset-jid)
-- __asset__ [`String`]
 
 ### setBRCharacter(asset)
 > Alias for [`Communicator\PartyMemberData#setBRCharacter`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator%5CPartyMemberData#setbrcharacterasset-jid)
