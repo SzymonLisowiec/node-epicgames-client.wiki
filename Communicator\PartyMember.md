@@ -20,6 +20,11 @@
 ### setInputType(inputType)
 > Alias for [`Communicator\PartyMemberData#setInputType`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator%5CPartyMemberData#setinputtypeinputtype-jid)
 
+### setBackpack(asset, jid)
+> Alias for [`Communicator\PartyMemberData#setBackpack`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator%5CPartyMemberData#setbackpackasset-jid)
+- __asset__ [`String`]
+- __jid__ [`String|Array|JID`]
+
 ### setBRCharacter(asset)
 > Alias for [`Communicator\PartyMemberData#setBRCharacter`](https://github.com/SzymonLisowiec/node-epicgames-client/wiki/Communicator%5CPartyMemberData#setbrcharacterasset-jid)
 
