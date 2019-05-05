@@ -7,7 +7,7 @@
 - __appId__ [`Integer`]
 - __buildId__ [`String`]
 - __time__ [`Date`]
-- __party__ [`Communiactor\Party`]
+- __party__ [`Communicator\Party`]
 
 ## Methods
 
