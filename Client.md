@@ -55,6 +55,7 @@ let client = new Client({
   - __displayName__ [`String`]
   - __email__ [`String`]
   - __password__ [`String`]
+  - __recaptchaResponse__ [`String`]
 
 ### resendEmailVerification()
 > Resend e-mail verification.
